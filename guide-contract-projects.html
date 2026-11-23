@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Contract projects — step by step — BPMSquare</title>
-<meta name="description" content="Run an awarded contract: allocate the budget, group lines into a WBS, buy out packages, record client changes and billing, and hand the project to the ERP." />
+<meta name="description" content="Run an awarded contract: make a project from a won tender or an accepted quote, allocate the budget, group lines into a WBS, buy out packages, record client changes and billing, and hand the project to the ERP." />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,8 +56,8 @@
   <div class="wrap">
     <div class="crumb"><a href="guides.html">Guides</a> / Sales</div>
     <h1>Contract projects, step by step</h1>
-    <p>A won tender becomes a contract project. You allocate the budget, buy out packages from suppliers, record client changes and billing, and hand the budget to the ERP.</p>
-    <div class="g-chips"><a href="#flow-1">Open a project and read its numbers</a><a href="#flow-2">Allocate the budget</a><a href="#flow-2b">Group lines into a WBS</a><a href="#flow-3">Buy out packages</a><a href="#flow-3b">Buy out from a WBS item</a><a href="#flow-4">Client changes, billing and handover</a></div>
+    <p>A won tender or an accepted quote becomes a contract project. You allocate the budget, buy out packages from suppliers (tender projects), record client changes and billing, and hand the budget to the ERP.</p>
+    <div class="g-chips"><a href="#flow-1">Open a project and read its numbers</a><a href="#flow-2">Allocate the budget</a><a href="#flow-2b">Group lines into a WBS</a><a href="#flow-3">Buy out packages</a><a href="#flow-3b">Buy out from a WBS item</a><a href="#flow-4">Client changes, billing and handover</a><a href="#flow-5">Make a project from an accepted quote</a><a href="#flow-6">Fill the budget from the estimate&#x27;s costs</a></div>
   </div>
 </div>
 
@@ -450,6 +450,119 @@
       <div class="gnum">10</div>
       <h3>Read the <b>WBS</b> sheet</h3>
       <p>A new <b>WBS</b> sheet comes with the file when the project has WBS items. It has one row for each item in tree order: <b>WBS</b>, <b>Name</b>, <b>Parent</b>, <b>Owner</b>, <b>Client amount</b>, <b>Allocated</b> and <b>Lines</b>, with sub-items rolled up. Under an item, one row for each part of a split line shows its <b>Share %</b>, <b>Qty</b>, <b>Unit</b> and client amount. Whole lines are not repeated, because the Budget sheet already says where they sit. The file is internal and carries cost.</p>
+    </div>
+  </article>
+</section>
+
+<section class="g-flow" id="flow-5">
+  <h2>Make a project from an accepted quote</h2>
+  <p class="g-sub">A quote that the customer accepted can become a contract project. It is never automatic. It needs Contract projects switched on for your workspace and edit rights on it. The project shown is <b>CPR-0004</b>, made from <b>SQ-2026-0017</b>.</p>
+
+  <article class="gstep" id="f5s1">
+    <div>
+      <div class="gnum">1</div>
+      <h3>Click <b>Create contract project</b></h3>
+      <p>The button is at the top right of a standard quote with the status <b>Accepted</b>. A sent quote becomes accepted when you click <b>Mark accepted</b>. Accepting a quote never makes a project by itself.</p>
+    </div>
+    <figure><img src="assets/guides/contract-projects-quote/q01-button.jpg" alt="Accepted standard quote SQ-2026-0017 with the Create contract project button at the top right" width="993" height="541" loading="lazy"><figcaption>The button on an accepted quote.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f5s2">
+    <div>
+      <div class="gnum">2</div>
+      <h3>Read the pop-up</h3>
+      <p><b>Budget lines</b> and <b>Contract value</b> are shown, not typed. There is one budget line for each charged quote line. The contract value is the quote subtotal before tax, so tax and shipping do not change the margin.</p>
+    </div>
+    <figure><img src="assets/guides/contract-projects-quote/q02-confirm.jpg" alt="Create contract project pop-up with 3 budget lines, contract value INR 18,960, project name, manager and planned start" width="993" height="541" loading="lazy"><figcaption>The pop-up.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f5s3" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">3</div>
+      <h3>Check <b>Project name</b>, <b>Manager</b> and <b>Planned start</b></h3>
+      <p>The name starts as the account and the quote number, here A. Datum Corporation - SQ-2026-0017. Change it if you want. <b>Manager</b> and <b>Planned start</b> can stay empty. Click <b>Create project</b>.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f5s4">
+    <div>
+      <div class="gnum">4</div>
+      <h3>Read the new project</h3>
+      <p>The project opens in <b>Draft</b>. The line under the title says where it came from: <b>from standard quote SQ-2026-0017</b>.</p>
+    </div>
+    <figure><img src="assets/guides/contract-projects-quote/q03-project.jpg" alt="New project CPR-0004 in Draft, with the line from standard quote SQ-2026-0017 under the title" width="993" height="541" loading="lazy"><figcaption>A project in Draft.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f5s5">
+    <div>
+      <div class="gnum">5</div>
+      <h3>Read <b>Made from</b></h3>
+      <p>On the <b>Overview</b> tab, the <b>Made from</b> card links back to the quote and shows the <b>Quote total</b>. Later changes to the quote do not change the project.</p>
+    </div>
+    <figure><img src="assets/guides/contract-projects-quote/q04-made-from.jpg" alt="Made from card on the Overview tab with the standard quote link and the quote total" width="993" height="541" loading="lazy"><figcaption>Made from.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f5s6">
+    <div>
+      <div class="gnum">6</div>
+      <h3>Open the <b>Budget</b> tab</h3>
+      <p>Each budget line has the client amount from the quote. <b>Allocated cost</b> is 0 and the line reads <b>No cost code</b>. Nothing is guessed: you type the costs, as in <a href="#flow-2">Allocate the budget</a>. The tabs have no <b>Buy-out</b>. Buy-out and <b>Fill from tender costs</b> belong to projects made from a tender.</p>
+    </div>
+    <div style="display:grid;gap:12px"><figure><img src="assets/guides/contract-projects-quote/q05-budget-tabs.jpg" alt="Project tabs Overview, Budget, WBS, Client changes, Client billing and Revisions, with no Buy-out tab" width="993" height="541" loading="lazy"><figcaption>The tabs.</figcaption></figure><figure><img src="assets/guides/contract-projects-quote/q06-budget-lines.jpg" alt="Budget table with three lines, client amounts, Allocated cost 0 and No cost code" width="993" height="541" loading="lazy"><figcaption>One line for each quote line.</figcaption></figure></div>
+  </article>
+
+  <article class="gstep" id="f5s7">
+    <div>
+      <div class="gnum">7</div>
+      <h3>Click <b>Open project</b> on the quote</h3>
+      <p>Back on the quote, the button now reads <b>Open project CPR-0004</b>. A quote has one project. If a colleague already made it, <b>Create project</b> opens that one instead of making another.</p>
+    </div>
+    <figure><img src="assets/guides/contract-projects-quote/q07-open-button.jpg" alt="The accepted quote with the button now reading Open project CPR-0004" width="993" height="541" loading="lazy"><figcaption>Open project.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f5s8" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">8</div>
+      <h3>Know where else the button is</h3>
+      <p>On a <b>Quotation</b>, once it is won and is the latest version. On an <b>Estimate</b>, once the standard quote made from it is accepted: the project is made from that quote. On the page of a deal that is not a tender, next to each accepted standard quote, up to three. A tender keeps its own <b>Mark won and create contract project</b>. The quotation and estimate buttons were checked in the demo and work the same way: one project per source, and the button turns into <b>Open project</b>.</p>
+    </div>
+  </article>
+</section>
+
+<section class="g-flow" id="flow-6">
+  <h2>Fill the budget from the estimate&#x27;s costs</h2>
+  <p class="g-sub">For a project made from a quote that was built from an estimate. It copies the estimate&#x27;s costs onto the budget.</p>
+
+  <article class="gstep" id="f6s1" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">1</div>
+      <h3>Click <b>Fill from estimate costs</b></h3>
+      <p>The button is on the <b>Budget</b> tab, at the right of the bar with <b>Allocate by</b> and <b>Revision</b>, with an &quot;i&quot;. It shows only when the project came from a standard quote that was made from an estimate, you allocate by <b>BOQ line</b> and the revision is a draft you can change. Save any typed costs first, or it asks you to.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f6s2" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">2</div>
+      <h3>Read where each cost goes</h3>
+      <p>Each quote line is matched to the estimate by its name. The estimate&#x27;s costs are split by cost category: resource types 11 (material), 21 (asset, such as moulds), 31 (labour), 41 (sub contractor or erection) and 51 (other direct cost, which also holds overhead and transport). The names shown are your workspace&#x27;s own resource type names. The quote line stays one line with the client&#x27;s rate and amount, and takes the first category as its cost. Each further category is a cost-only line under it, named after the quote line with the category after it, and has no client amount. Cost lines stay in the WBS item of their quote line.</p>
+    </div>
+    <figure><img src="assets/guides/contract-projects-quote/q08-filled.jpg" alt="The Budget tab after Fill from estimate costs, with allocated costs on every line" width="993" height="541" loading="lazy"><figcaption>After the fill.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f6s3" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">3</div>
+      <h3>Read what was left</h3>
+      <p>A message says how many lines were filled and lists up to three that were not matched, with the reason. A line is left alone when its name is not in the estimate, its name is used twice, an estimate line has no cost yet, it already has a cost you typed, or it is an option of an alternative quote. Nothing is guessed: those lines stay unallocated and you type their cost. The result is saved at once.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f6s4" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">4</div>
+      <h3>Press it again after the estimate changes</h3>
+      <p>A second press replaces the lines the first press wrote. A line you changed by hand is not touched. The button works on a draft revision. When the revision is approved or waiting for approval, start a revision first.</p>
     </div>
   </article>
 </section>

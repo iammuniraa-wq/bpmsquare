@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI automation — step by step — BPMSquare</title>
-<meta name="description" content="Open the AI automation gallery, read what Tender Watch and Attendance Anomalies found and why, dismiss a suggestion, send a drafted note after you edit it, read a run, and set up and pause the agents." />
+<meta name="description" content="Open the AI automation gallery, read what Tender Watch and Attendance Anomalies found and why, dismiss a suggestion, send a drafted note after you edit it, read a run, set up and pause the agents, and ask the Assistant to analyse a company or write a company report." />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,8 +56,8 @@
   <div class="wrap">
     <div class="crumb"><a href="guides.html">Guides</a> / Platform</div>
     <h1>AI automation, step by step</h1>
-    <p>Agents that watch your workspace and suggest the next step. Tender Watch finds tenders at risk of missing their bid end date. Attendance Anomalies finds patterns a daily list hides. They only suggest: a person approves everything that reaches someone.</p>
-    <div class="g-chips"><a href="#flow-1">Open the gallery</a><a href="#flow-2">Read a Tender Watch finding</a><a href="#flow-3">See why the agent said it</a><a href="#flow-4">Dismiss, or mark Not an issue</a><a href="#flow-5">Review and send a drafted note</a><a href="#flow-6">Read a run</a><a href="#flow-7">Read an Attendance Anomalies finding</a><a href="#flow-8">Set up an agent</a><a href="#flow-9">Pause all agents</a></div>
+    <p>Agents that watch your workspace and suggest the next step. Tender Watch finds tenders at risk of missing their bid end date. Attendance Anomalies finds patterns a daily list hides. They only suggest: a person approves everything that reaches someone. The last two tasks show how the Assistant analyses a company from the public web.</p>
+    <div class="g-chips"><a href="#flow-1">Open the gallery</a><a href="#flow-2">Read a Tender Watch finding</a><a href="#flow-3">See why the agent said it</a><a href="#flow-4">Dismiss, or mark Not an issue</a><a href="#flow-5">Review and send a drafted note</a><a href="#flow-6">Read a run</a><a href="#flow-7">Read an Attendance Anomalies finding</a><a href="#flow-8">Set up an agent</a><a href="#flow-9">Pause all agents</a><a href="#flow-10">Analyse a company with the Assistant</a><a href="#flow-11">Ask for a full company report</a></div>
   </div>
 </div>
 
@@ -588,6 +588,122 @@
     <figure><img src="assets/guides/ai-automation/f9-02-info.jpg" alt="Information tip next to Pause all agents" width="904" height="233" loading="lazy"><figcaption>The explanation.</figcaption></figure>
   </article>
 
+</section>
+
+<section class="g-flow" id="flow-10">
+  <h2>Analyse a company with the Assistant</h2>
+  <p class="g-sub">Do this to see whether a company is worth following up, from public web pages and from your own records. It needs web research switched on for your workspace, and access to Accounts.</p>
+
+  <article class="gstep" id="f10s1" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">1</div>
+      <h3>Ask the Assistant to analyse a company</h3>
+      <p>Open the Assistant and type, for example, <b>Analyse Siemens</b>. If a saved analysis younger than seven days exists, it is shown at once. Otherwise the Assistant says it needs a web search first, and asks. This step has no screenshot.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f10s2">
+    <div>
+      <div class="gnum">2</div>
+      <h3>Click <b>Yes</b></h3>
+      <p>The card <b>Analyse with web research?</b> names the company. Nothing leaves your workspace until you press <b>Yes</b>, and one Yes covers that one company only. <b>No</b> runs nothing.</p>
+    </div>
+    <figure><img src="assets/guides/company-report/r01-consent.jpg" alt="The Assistant asking Analyse with web research? for Siemens, with Yes and No" width="993" height="541" loading="lazy"><figcaption>The Assistant asks once.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f10s3">
+    <div>
+      <div class="gnum">3</div>
+      <h3>Read the <b>Fit</b> and <b>Timing</b> line</h3>
+      <p>The card opens with <b>Worth following up</b>: <b>Yes</b>, <b>Not now</b> or <b>Unclear</b>, and one sentence. Under it is the line <b>Fit: Unknown &middot; Timing: from public news only</b>. Click it to see what counts for and against. Fit is <b>Strong</b>, <b>Partial</b>, <b>Weak</b> or <b>Unknown</b>. For an account, Timing is its Buying signals stage; for any other company it comes from public news only. Fixed rules decide the verdict; the AI only words the sentence.</p>
+    </div>
+    <figure><img src="assets/guides/company-report/r02-fit-timing.jpg" alt="Analysis card in the Assistant with the line Fit: Unknown, Timing: from public news only" width="993" height="541" loading="lazy"><figcaption>Fit and Timing.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f10s4" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">4</div>
+      <h3>Read the rest of the card</h3>
+      <p><b>What they are doing</b> lists dated items from the public web; items that could not be tied to this company are left out. <b>What we have in our system</b> is read from your own records, only the parts you may see, or says <b>Not in your system yet</b>. <b>Next steps</b> are buttons, such as <b>Create account</b> or <b>Open account</b>. The card shows no web sources. This step has no screenshot.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f10s5" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">5</div>
+      <h3>Click <b>Refresh</b></h3>
+      <p>The card says <b>Saved</b> or <b>Refreshed</b> and how long ago. A saved analysis is reused for seven days. <b>Refresh</b> runs a new one, at most once an hour for a company. There is also a daily limit on web analyses; a saved card still opens when it is reached. This step has no screenshot.</p>
+    </div>
+  </article>
+</section>
+
+<section class="g-flow" id="flow-11">
+  <h2>Ask for a full company report</h2>
+  <p class="g-sub">A report is longer than the analysis: sections, numbered sources, and a copy you can save to the record. The two pictures above show the short analysis, not the report. This guide has no screenshots of the report itself.</p>
+
+  <article class="gstep" id="f11s1" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">1</div>
+      <h3>Ask for a report</h3>
+      <p>In the Assistant, ask for a <b>report</b>, <b>research</b>, <b>background</b> or a <b>competitor profile</b> on a company. The company can be an account or a lead on your screen, or a name you type. From anywhere you can also press Ctrl+K (Cmd+K on a Mac) and type <b>analyse</b>, <b>research</b>, <b>competitor</b>, <b>company report</b> or <b>background on</b> followed by the company. The first result, <b>Ask the assistant: company report on</b> the company, hands the question to the Assistant.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s2" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">2</div>
+      <h3>Click <b>Yes</b></h3>
+      <p>A saved report younger than seven days is shown at once, with no question and no search. Otherwise the card <b>Research on the web?</b> asks once, names the company and says <b>Up to 7 searches</b>. The &quot;i&quot; explains that a report counts as one of your daily searches and uses more of the monthly AI allowance. A report can take one to three minutes to come back.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s3" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">3</div>
+      <h3>Read the sections</h3>
+      <p>The header shows the company name, a one-line summary, and when the report was made or saved. The sections are <b>Overview</b> (open), <b>Products and services</b>, <b>Size and financials</b>, <b>Leadership</b>, <b>Recent news</b>, <b>Projects and clients</b>, <b>Strengths</b>, <b>Weaknesses</b> and <b>How they compete with us</b>. Click a section to open or close it. A section with nothing in it is not shown.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s4" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">4</div>
+      <h3>Check the sources</h3>
+      <p>Every statement ends with a number such as [3] that opens the page it came from. Dates show when the page gave one, and older items are greyed. The numbered <b>Sources</b> list is always visible under the sections. A muted line says how many statements were left out because no page backed them.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s5" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">5</div>
+      <h3>Read <b>Leadership</b> and <b>How they compete with us</b></h3>
+      <p><b>Leadership</b> shows a name and a title only as the company publishes them on its own website or press releases. No e-mail, phone, address, family, age, social profile or private-life fact is kept. <b>How they compete with us</b> is marked <b>Inference</b>: it is the Assistant&#x27;s own reading, built only from the subjects your workspace sells, and has no source.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s6" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">6</div>
+      <h3>Click <b>Refresh</b></h3>
+      <p>It runs the research again. A company can be refreshed once an hour, and each person can make 10 reports a day. When a limit or the monthly allowance stops a new run, you get the saved report with a sentence that says why.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s7" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">7</div>
+      <h3>Click <b>Save to account</b></h3>
+      <p>The buttons at the bottom depend on where you are: <b>Save to account</b>, <b>Save to lead</b>, <b>Save to deal</b> and, for a competitor on a tender, <b>Save to competitor</b>. Saving posts a readable copy of the report, with its numbered sources, as a comment on that record&#x27;s timeline. For a competitor it keeps the sourced facts as that competitor&#x27;s evidence. It needs the record&#x27;s timeline and your access to the record.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f11s8" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">8</div>
+      <h3>If the Assistant says web research is off</h3>
+      <p>The BPMSquare team switches web research on for a workspace, and it needs the AI assistant. The Assistant names the reason: it is not switched on for this workspace, it needs the AI assistant, or the workspace blocks calls to outside services. An administrator can change the last one. The Ctrl+K row is then not offered.</p>
+    </div>
+  </article>
 </section>
 
 </div></main>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Integrations and API — step by step — BPMSquare</title>
-<meta name="description" content="Find your API key and the API reference, send data out with webhooks, and see how your ERP is connected." />
+<meta name="description" content="Find your API key and the API reference, send data out with webhooks, see how your ERP is connected, and add a REST or OData connection of your own." />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,8 +56,8 @@
   <div class="wrap">
     <div class="crumb"><a href="guides.html">Guides</a> / Settings</div>
     <h1>Integrations and API, step by step</h1>
-    <p>Everything that connects BPMSquare to other systems sits under INTEGRATIONS in Settings: API keys, webhooks and the Integration middleware for your ERP. Only an administrator sees most of these screens. This guide never shows a key.</p>
-    <div class="g-chips"><a href="#flow-1">API keys and reference</a><a href="#flow-2">Webhooks</a><a href="#flow-3">ERP connection</a></div>
+    <p>Everything that connects BPMSquare to other systems sits under INTEGRATIONS in Settings: API keys, webhooks and the Integration middleware for your ERP and for connections you add yourself. Only an administrator sees most of these screens. This guide never shows a key.</p>
+    <div class="g-chips"><a href="#flow-1">API keys and reference</a><a href="#flow-2">Webhooks</a><a href="#flow-3">ERP connection</a><a href="#flow-4">Add a connection of your own</a></div>
   </div>
 </div>
 
@@ -197,13 +197,12 @@
     </div>
     <figure><img src="assets/guides/integrations/15-connector-chip.jpg" alt="The Dynamics 365 connector chip marked" width="945" height="540" loading="lazy"><figcaption>Pick the ERP.</figcaption></figure>
   </article>
-  <article class="gstep" id="f3s2">
+  <article class="gstep" id="f3s2" style="grid-template-columns:1fr">
     <div>
       <div class="gnum">2</div>
-      <h3>Click <b>+ Add connector</b></h3>
-      <p><b>+ Add connector</b> adds another system. The “i” icon next to it explains what you can connect.</p>
+      <h3>Click <b>Connections</b></h3>
+      <p>The <b>Connections</b> chip, after the ERP chips, opens one list of your ERP connectors and the connections you add yourself. The “i” icon next to it explains the list. Adding a system is shown in the next section. This step has no screenshot here; the list is shown in <a href="#f4s1">step 1 of the next section</a>.</p>
     </div>
-    <figure><img src="assets/guides/integrations/16-add-connector.jpg" alt="The Add connector chip marked" width="945" height="540" loading="lazy"><figcaption>Connect another system.</figcaption></figure>
   </article>
   <article class="gstep" id="f3s3">
     <div>
@@ -244,6 +243,132 @@
       <p><b>Resync</b> sends records again when something needs to be repeated.</p>
     </div>
     <figure><img src="assets/guides/integrations/21-resync.jpg" alt="The Resync tab marked" width="945" height="540" loading="lazy"><figcaption>Send again.</figcaption></figure>
+  </article>
+</section>
+
+<section class="g-flow" id="flow-4">
+  <h2>Add a connection of your own</h2>
+  <p class="g-sub">Do this to read from, or send to, a web service that is not one of your ERP connectors. A connection is a REST API or an OData v4 service. It starts with no endpoints: you add only what you need. The connection shown is <b>Test REST</b>, a public test service, with the endpoint <b>Read products</b>.</p>
+
+  <article class="gstep" id="f4s1">
+    <div>
+      <div class="gnum">1</div>
+      <h3>Click <b>Connections</b></h3>
+      <p>In <b>Settings</b>, under <b>INTEGRATIONS</b>, open <b>Integration middleware</b> and click the <b>Connections</b> chip. The list shows <b>Name</b>, <b>Type</b>, <b>Status</b> and <b>Last test</b>. Your ERP connectors have <b>Open</b>. Connections you add have <b>Test</b> and a menu with <b>Endpoints</b>, <b>Edit</b> and <b>Disconnect</b>.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c01-list.jpg" alt="Integration middleware with the Connections chip and the Add connection button above the list" width="993" height="541" loading="lazy"><figcaption>The Connections list.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s2" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">2</div>
+      <h3>Click <b>Add connection</b> and choose a type</h3>
+      <p>A side panel opens with three steps. Step 1 offers <b>REST API</b>, for any web service with a JSON API, and <b>OData v4 service</b>, for systems such as Dynamics 365, SAP and Business Central. <b>Email</b> (and <b>Webhook</b>, where the webhooks list is on) open their own pages instead. This step has no screenshot.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f4s3">
+    <div>
+      <div class="gnum">3</div>
+      <h3>Fill in <b>Name</b>, <b>Address</b> and <b>Sign in with</b></h3>
+      <p>The address starts with https:// and has no user name or <code>?key=value</code> in it. <b>Sign in with</b> offers <b>No sign-in</b>, <b>API key</b>, <b>User name and password</b>, <b>Bearer token</b> and <b>OAuth 2 client credentials</b>. Each type asks for its own few fields. A REST API also has an optional <b>Check path</b>, such as /health, that the test reads. Click <b>Next</b>.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c02-add.jpg" alt="Add connection, step 2 of 3, with Name, Address, Sign in with set to No sign-in, and Check path" width="993" height="541" loading="lazy"><figcaption>Step 2 of 3.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s4" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">4</div>
+      <h3>Type a secret once</h3>
+      <p>The API key, password, token or client secret is typed once and stored sealed. It is never shown again: the field reads <b>Stored</b>, and leaving it blank when you edit keeps it. This guide never shows a secret.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f4s5">
+    <div>
+      <div class="gnum">5</div>
+      <h3>Click <b>Test</b></h3>
+      <p>Step 3 repeats what you entered, then the test reads the system once and changes nothing in it. A good answer is <b>Connected.</b> in green. For an OData service the test reads its description and also says how many entity sets it offers.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c03-test-ok.jpg" alt="Add connection, step 3 of 3, with the green message Connected." width="993" height="541" loading="lazy"><figcaption>A passing test.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s6">
+    <div>
+      <div class="gnum">6</div>
+      <h3>Read a failed test</h3>
+      <p>The answer says what to fix in plain words. <b>The address returned a web page, not data.</b> means you gave the address of a website, so use the address of its API. <b>The address could not be found.</b> means the host name is misspelt. This second message has no screenshot. A short vendor code may follow, as a reference for support.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c04-test-web-page.jpg" alt="Test result in red: The address returned a web page, not data, with the Save without a passing test button below" width="993" height="541" loading="lazy"><figcaption>A web page, not data.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s7" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">7</div>
+      <h3>Click <b>Save</b></h3>
+      <p>After a passing test the button reads <b>Save</b>. After a failed test, or no test, it reads <b>Save without a passing test</b>, which saves the connection anyway. Saving runs the test once more, and the list row shows that answer under <b>Status</b>. The address must be public: BPMSquare cannot reach a service that sits only inside a private network.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f4s8">
+    <div>
+      <div class="gnum">8</div>
+      <h3>Click <b>Add endpoint</b></h3>
+      <p>Click the connection&#x27;s name, or <b>Endpoints</b> in its menu. The panel starts with <b>No endpoints yet</b>. Click <b>Add endpoint</b>, then <b>By hand</b>. Enter a <b>Name</b>, the <b>Direction</b> (<b>In</b> reads from the system, <b>Out</b> sends to it), what it <b>Serves</b> (Quote, Customers, Contacts, Products or Projects), the <b>Method</b> and <b>Path</b>, or for OData the <b>Entity set</b>, and <b>Runs</b>. Click <b>Add</b>.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c05-endpoint-form.jpg" alt="Add endpoint form, by hand: Name Read products, Direction In, Serves Products, Method GET, Path /get, Runs Manual" width="993" height="541" loading="lazy"><figcaption>An endpoint, by hand.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s9">
+    <div>
+      <div class="gnum">9</div>
+      <h3>Read the endpoint list</h3>
+      <p>The endpoint is saved switched off. Switch <b>On</b> once its mapping is saved. <b>Manual</b> runs from here. <b>Schedule</b> and <b>On change</b> are saved, but the engine that runs them is not switched on yet.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c06-endpoint-list.jpg" alt="Endpoints panel with Read products, GET /get, serves Products, and the On switch off" width="993" height="541" loading="lazy"><figcaption>Saved, and off.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s10">
+    <div>
+      <div class="gnum">10</div>
+      <h3>Click <b>Try</b></h3>
+      <p>Open the menu of an <b>In</b> endpoint and click <b>Try</b>. It reads the first rows from the system and says what it found, here <b>Read 1 row</b> and the field names. Nothing is changed in the system.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c07-try.jpg" alt="Endpoints panel with the green message Read products: Read 1 row, and the field names" width="993" height="541" loading="lazy"><figcaption>Try reads and reports.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s11">
+    <div>
+      <div class="gnum">11</div>
+      <h3>Open <b>Monitor</b></h3>
+      <p>The try is recorded as one line: direction <b>In</b>, and what it serves, here <b>products</b>. A failed try is recorded too, with its plain-language reason.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c08-monitor.jpg" alt="Monitor table with a new line, In, products, at the top" width="993" height="541" loading="lazy"><figcaption>One line in the Monitor.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s12">
+    <div>
+      <div class="gnum">12</div>
+      <h3>Open <b>Mapping</b></h3>
+      <p>Choose <b>Open mapping</b> in the endpoint&#x27;s menu, or open the <b>Mapping</b> tab. Your connection appears in the list as the object and the connection name, here <b>Products &harr; Test REST</b>. Fields are matched there, once for each connection and object.</p>
+    </div>
+    <figure><img src="assets/guides/connections/c09-mapping.jpg" alt="Mapping tab with the list set to Products and Test REST" width="993" height="541" loading="lazy"><figcaption>Mapping for the connection.</figcaption></figure>
+  </article>
+
+  <article class="gstep" id="f4s13" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">13</div>
+      <h3>Add endpoints another way</h3>
+      <p>In <b>Add endpoint</b>, <b>From the system</b> reads what the system says it offers: for a REST API its OpenAPI description, at a path you can change (it starts as /openapi.json), and for OData what the service offers. Tick the ones you want and choose what each serves. <b>From a template</b> is for OData connections only: Dynamics 365 Finance and Operations, Dynamics 365 Sales (Dataverse), Business Central, and SAP S/4HANA business partners and products. A REST API has no templates. Nothing is added until you pick it. These two ways were not run for this guide, so this step has no screenshot.</p>
+    </div>
+  </article>
+
+  <article class="gstep" id="f4s14" style="grid-template-columns:1fr">
+    <div>
+      <div class="gnum">14</div>
+      <h3>Change or remove</h3>
+      <p><b>Edit</b> in the connection&#x27;s menu opens the same panel at step 2. <b>Disconnect</b> removes the connection, its endpoints and the stored sign-in; records already brought in stay. <b>Remove</b> on an endpoint keeps its saved mapping and past messages. This step has no screenshot.</p>
+    </div>
   </article>
 </section>
 
